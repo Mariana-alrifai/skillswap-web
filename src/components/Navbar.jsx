@@ -26,7 +26,8 @@ export default function Navbar() {
   const publicLinks = [
     { to: '/', label: 'Home' },
     { to: '/explore', label: 'Explore' },
-    { to: '/features', label: 'How It Works' },
+    { to: '/about', label: 'About' },
+    { to: '/features', label: 'Features' },
     { to: '/contact', label: 'Contact' },
   ]
 

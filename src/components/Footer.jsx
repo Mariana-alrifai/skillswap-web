@@ -31,7 +31,8 @@ export default function Footer() {
             <h4>Quick Links</h4>
             <ul>
               <li><Link to="/explore">Explore Skills</Link></li>
-              <li><Link to="/features">How It Works</Link></li>
+              <li><Link to="/about">About</Link></li>
+              <li><Link to="/features">Features</Link></li>
               <li><Link to="/register">Join Free</Link></li>
             </ul>
           </div>

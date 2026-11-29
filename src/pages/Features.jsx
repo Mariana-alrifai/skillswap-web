@@ -2,15 +2,8 @@ import { Link } from 'react-router-dom'
 import VerificationBadge from '../components/VerificationBadge'
 import { CREDIT_RULE, STARTER_CREDITS } from '../data/sampleData'
 
-// "How It Works" page. It combines the former About page (problem, mission, credits)
-// with the features and verification explanation, so visitors find everything in one place.
-
-const problems = [
-  'Private lessons and courses are expensive.',
-  'People with useful skills have no simple place to share them.',
-  'Finding a qualified teacher for one specific skill is hard.',
-  'Most learning sites sell courses instead of connecting people.',
-]
+// Features page ("Services/Features"): steps, credit rule, verification and the feature list.
+// The "why" (problem, mission) lives on the About page.
 
 const steps = [
   ['👤', 'Create your profile', 'Sign up and list the skills you want to learn.'],
@@ -41,30 +34,14 @@ export default function Features() {
     <>
       <section className="page-head">
         <div className="container">
-          <p className="eyebrow">How It Works</p>
-          <h1>Skills are worth more when they are shared</h1>
-          <p className="lead">SkillSwap connects people who want to learn with verified people who can teach, using credits instead of money.</p>
-        </div>
-      </section>
-
-      {/* 1. WHY */}
-      <section className="section">
-        <div className="container grid grid-2">
-          <div className="card">
-            <h2>The problem</h2>
-            <ul className="list">
-              {problems.map((p) => <li key={p}>{p}</li>)}
-            </ul>
-          </div>
-          <div className="card">
-            <h2>Our mission</h2>
-            <p>Make learning affordable and trustworthy. Everyone has something to teach and something to learn, and every teacher has proven their skill.</p>
-          </div>
+          <p className="eyebrow">Features</p>
+          <h1>How SkillSwap works</h1>
+          <p className="lead">From creating your profile to your first session: the steps, the credit rule, how teachers are verified, and every feature in one place.</p>
         </div>
       </section>
 
       {/* 2. STEPS */}
-      <section className="section alt">
+      <section className="section">
         <div className="container">
           <h2>Four steps</h2>
           <ol className="grid grid-4 hiw-steps">
@@ -80,7 +57,7 @@ export default function Features() {
       </section>
 
       {/* 3. CREDITS */}
-      <section className="section">
+      <section className="section alt">
         <div className="container">
           <h2>Credits, not money</h2>
           <p className="muted">A direct swap only works when two people want exactly what the other teaches. Credits remove that limit: teach anyone, learn from anyone.</p>
@@ -93,7 +70,7 @@ export default function Features() {
       </section>
 
       {/* 4. VERIFICATION */}
-      <section className="section alt" id="verification">
+      <section className="section" id="verification">
         <div className="container">
           <h2>How teachers are verified</h2>
           <p className="muted">Proof is required. To teach a skill, a member needs one approved proof for it. Nobody reviews their own submission.</p>
@@ -120,7 +97,7 @@ export default function Features() {
       </section>
 
       {/* 5. FEATURES */}
-      <section className="section">
+      <section className="section alt">
         <div className="container">
           <h2>Everything in one place</h2>
           <div className="grid grid-3">

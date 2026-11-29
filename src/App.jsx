@@ -4,6 +4,7 @@ import Navbar from './components/Navbar'
 import Footer from './components/Footer'
 import Home from './pages/Home'
 import Features from './pages/Features'
+import About from './pages/About'
 import Contact from './pages/Contact'
 import Explore from './pages/Explore'
 import TeacherProfile from './pages/TeacherProfile'
@@ -41,7 +42,7 @@ export default function App() {
       <main id="main">
         <Routes>
           <Route path="/" element={<Home />} />
-          <Route path="/about" element={<Navigate to="/features" replace />} />
+          <Route path="/about" element={<About />} />
           <Route path="/features" element={<Features />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="/explore" element={<Explore />} />
